@@ -7,7 +7,7 @@
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#f5f7f7">
   <title>Đào Quốc Bảo · Video Editor</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=353f17f40afa">
   <script src="portfolio.js" defer></script>
 </head>
 <body>
@@ -33,9 +33,8 @@
         <img src="images/portrait.jpg" alt="Đào Quốc Bảo trên thuyền" width="1080" height="1920" fetchpriority="high">
       </div>
     </section>
-    <section class="works" id="portfolio" aria-labelledby="works-title">
+    <section class="works" id="portfolio" aria-label="Sản phẩm">
       <div class="shell">
-        <h2 class="section-title" id="works-title">Sản phẩm chọn lọc</h2>
         <article class="clip featured">
     <div class="clip-info">
       <h3>ViruSs đoán đề thi 2023</h3>
@@ -92,7 +91,11 @@
     </div>
     <p class="video-status" hidden role="status">Video chưa tải được. Bấm phát để thử lại.</p>
   </article>
-<article class="clip">
+        </div>
+        <section class="other" aria-labelledby="other-title">
+          <h2 id="other-title">Một số sản phẩm khác</h2>
+          <div class="clip-grid">
+            <article class="clip">
     <div class="clip-info">
       <h3>Tháng cô hồn</h3>
       <p class="metadata"><span>Hài tình huống · VinFast</span><span>1:31</span></p>
@@ -125,12 +128,24 @@
     </div>
     <p class="video-status" hidden role="status">Video chưa tải được. Bấm phát để thử lại.</p>
   </article>
-        </div>
+<article class="clip">
+    <div class="clip-info">
+      <h3>Đi làm trễ</h3>
+      <p class="metadata"><span>Hài tình huống</span><span>0:45</span></p>
+    </div>
+    <div class="clip-media">
+      <video data-project="di-lam-tre" aria-label="Đi làm trễ" controls playsinline preload="none" poster="images/di-lam-tre.jpg" src="video/di-lam-tre.mp4"></video>
+      <button class="play" type="button" aria-label="Phát Đi làm trễ"><span aria-hidden="true"></span></button>
+    </div>
+    <p class="video-status" hidden role="status">Video chưa tải được. Bấm phát để thử lại.</p>
+  </article>
+          </div>
+        </section>
       </div>
     </section>
     <section class="approach" id="tu-duy" aria-labelledby="approach-title">
       <div class="shell approach-grid">
-        <h2 class="section-title" id="approach-title">Những gì tôi có thể làm cho bạn</h2>
+        <h2 class="section-title" id="approach-title">Tư duy làm nghề</h2>
         <div class="approach-copy">
           <p class="statement"><strong>Tạo ra những video thực sự mang lại giá trị – không chỉ đơn thuần là những sản phẩm được cắt ghép đẹp mắt.</strong></p>
           <p><strong>Storytelling là thế mạnh mà tôi luôn tự tin.</strong> Với tôi, mạch truyện và nhịp dựng là hai yếu tố quan trọng nhất. Hiệu ứng và âm thanh chỉ cần vừa đủ để làm nổi bật nội dung và cảm xúc, thay vì lấn át câu chuyện.</p>
