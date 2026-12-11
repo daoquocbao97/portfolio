@@ -64,7 +64,7 @@ h1 { font-size: clamp(2.95rem, 7.2vw, 6.9rem); font-weight: 740; line-height: .9
 .clip-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(.8rem, 2vw, 1.55rem); margin-top: clamp(1.85rem, 4vw, 3.1rem); }
 .other { border-top: 1px solid var(--line); margin-top: clamp(2.7rem, 5.3vw, 4.8rem); padding-top: clamp(1.7rem, 3vw, 2.5rem); }
 .other h2 { font-size: clamp(1.5rem, 3vw, 2.45rem); line-height: 1.13; letter-spacing: -.037em; scroll-margin-top: 5rem; }
-.other .clip-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 1.5rem; }
+.other .clip-grid { margin-top: 1.5rem; }
 .landscape { grid-column: 1 / -1; grid-template-columns: minmax(0, 1.35fr) minmax(0, .65fr); column-gap: clamp(1rem, 4vw, 3rem); align-items: center; padding-top: .35rem; }
 .landscape .clip-info { grid-row: 1; grid-column: 2; margin-top: 0; }
 .landscape .clip-info h3 { font-size: clamp(1.25rem, 2.9vw, 2.35rem); }
@@ -137,8 +137,7 @@ h1 { font-size: clamp(2.95rem, 7.2vw, 6.9rem); font-weight: 740; line-height: .9
   .featured .clip-info h3 { max-width: none; }
   .featured .metadata { margin-top: .35rem; }
   .featured .clip-media { aspect-ratio: .95; grid-row: 1; grid-column: 1; }
-  .other .clip-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .landscape { grid-column: auto; grid-template-columns: minmax(0, 1fr); align-items: start; padding-top: 0; }
+  .landscape { grid-template-columns: minmax(0, 1fr); align-items: start; padding-top: 0; }
   .landscape .clip-info { grid-row: 2; grid-column: 1; margin-top: .7rem; }
   .landscape .clip-info h3 { font-size: clamp(1.07rem, 1.75vw, 1.42rem); }
   .approach-grid, .contact-grid { grid-template-columns: minmax(0, 1fr); }
@@ -150,7 +149,7 @@ h1 { font-size: clamp(2.95rem, 7.2vw, 6.9rem); font-weight: 740; line-height: .9
 @media (max-width: 375px) {
   .shell { width: calc(100% - 1.4rem); }
   nav { gap: .48rem; }
-  .clip-grid, .other .clip-grid { grid-template-columns: minmax(0, 1fr); }
+  .clip-grid { grid-template-columns: minmax(0, 1fr); }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
