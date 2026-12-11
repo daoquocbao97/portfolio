@@ -55,8 +55,8 @@ h1 { font-size: clamp(2.95rem, 7.2vw, 6.9rem); font-weight: 740; line-height: .9
 .play span { width: 0; height: 0; margin-left: .16rem; border-top: .53rem solid transparent; border-bottom: .53rem solid transparent; border-left: .84rem solid currentColor; }
 .video-status { margin-top: .4rem; color: var(--muted); font-size: .91rem; }
 .featured { display: grid; grid-template-columns: minmax(0, .78fr) minmax(0, 1.22fr); align-items: center; background: var(--dark); color: #fff; }
-.featured .clip-info { grid-row: 1; grid-column: 1; padding: clamp(1.4rem, 4.4vw, 4rem); margin: 0; }
-.featured .clip-info h3 { font-size: clamp(1.55rem, 4vw, 3.65rem); max-width: 11ch; line-height: 1.05; letter-spacing: -.053em; }
+.featured .clip-info { grid-row: 1; grid-column: 1; padding: clamp(1.4rem, 4.4vw, 4rem); margin: 0; container-type: inline-size; }
+.featured .clip-info h3 { font-size: min(clamp(1.55rem, 4vw, 3.65rem), 14cqi); line-height: 1.05; letter-spacing: -.053em; white-space: nowrap; }
 .featured .metadata { color: #d3ebea; margin-top: .85rem; }
 .featured .clip-media { grid-row: 1; grid-column: 2; aspect-ratio: 1.47; background: #182027; }
 .featured .clip-media::before { content: ''; position: absolute; inset: -20%; background: var(--featured-poster) center 45% / cover; filter: blur(30px) brightness(.43); }
@@ -134,7 +134,6 @@ h1 { font-size: clamp(2.95rem, 7.2vw, 6.9rem); font-weight: 740; line-height: .9
   .portrait img { aspect-ratio: 2.45; object-position: center 27%; }
   .featured { grid-template-columns: minmax(0, 1fr); }
   .featured .clip-info { grid-row: 2; padding: .95rem 1rem 1.2rem; }
-  .featured .clip-info h3 { max-width: none; }
   .featured .metadata { margin-top: .35rem; }
   .featured .clip-media { aspect-ratio: .95; grid-row: 1; grid-column: 1; }
   .landscape { grid-template-columns: minmax(0, 1fr); align-items: start; padding-top: 0; }
