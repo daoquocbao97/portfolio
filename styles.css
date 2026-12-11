@@ -59,7 +59,7 @@ h1 { font-size: clamp(2.95rem, 7.2vw, 6.9rem); font-weight: 740; line-height: .9
 .featured .clip-info h3 { font-size: clamp(1.55rem, 4vw, 3.65rem); max-width: 11ch; line-height: 1.05; letter-spacing: -.053em; }
 .featured .metadata { color: #d3ebea; margin-top: .85rem; }
 .featured .clip-media { grid-row: 1; grid-column: 2; aspect-ratio: 1.47; background: #182027; }
-.featured .clip-media::before { content: ''; position: absolute; inset: -20%; background: url('images/exam-a.jpg') center 45% / cover; filter: blur(30px) brightness(.43); }
+.featured .clip-media::before { content: ''; position: absolute; inset: -20%; background: var(--featured-poster) center 45% / cover; filter: blur(30px) brightness(.43); }
 .featured .video-status { padding: .5rem 1rem 1rem; color: #d3ebea; }
 .clip-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(.8rem, 2vw, 1.55rem); margin-top: clamp(1.85rem, 4vw, 3.1rem); }
 .other { border-top: 1px solid var(--line); margin-top: clamp(2.7rem, 5.3vw, 4.8rem); padding-top: clamp(1.7rem, 3vw, 2.5rem); }
