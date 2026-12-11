@@ -8,6 +8,7 @@ for (const video of activeVideos) {
   if (modernVideo) video.src = video.dataset.original;
 
   function play() {
+    if (video.error) video.load();
     status.hidden = true;
     button.hidden = true;
     video.play().catch(() => { button.hidden = false; });
